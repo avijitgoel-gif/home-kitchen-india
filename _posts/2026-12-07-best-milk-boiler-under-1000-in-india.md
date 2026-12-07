@@ -44,7 +44,7 @@ The listing title only says "Elegant", but the brand field and the manufacturer 
 
 **Why it wins:** 2 litres is the right size for a family that buys two half litre packets a day plus extra for curd or tea, and no other boiler here has this many ratings.
 
-**Watch out for:** a 3.7 average is not high. Read the recent reviews about the whistle and handle before you order, and keep the return window in mind.
+**Watch out for:** a 3.7 average is not high, so read recent reviews about the whistle and handle first.
 
 ### 2. Premier 1.5 litre milk boiler: best rated whistle cooker
 
@@ -158,7 +158,7 @@ For most homes, the [Pigeon Elegant 2 litre milk boiler](https://www.amazon.in/d
 
 ## Sources
 
-- Amazon.in product pages for Pigeon Elegant PGN_1040 (B00NL198K8), Premier 1.5 L (B00JM90HPS), Next Future NEXT_MB (B0DY19WW52), Milton Pro Cook tea pan (B0BWRGKDKF) all checked 7 December 2026
+- Amazon.in product pages for Pigeon Elegant PGN_1040 (B00NL198K8), Premier 1.5 L (B00JM90HPS), Next Future NEXT_MB (B0DY19WW52), and Milton Pro Cook tea pan (B0BWRGKDKF), all checked 7 December 2026
 - Dr K. Anbarasu, Quality Control Wing, Tamil Nadu Milk Producers Federation, "Milk cooker", Question corner: [The Hindu](https://www.thehindu.com/sci-tech/question-corner/article7177416.ece)
 - S.O. 1661(E), 30 March 2026, Cookware, Utensils and Cans for Foods and Beverages (Quality Control) Order, 2026: [BIS](https://www.bis.gov.in/wp-content/uploads/2026/04/Cookware-Utensils-and-Cans-for-Foods-and-Beverages-Quality-Control-Order-2026.pdf)
 
