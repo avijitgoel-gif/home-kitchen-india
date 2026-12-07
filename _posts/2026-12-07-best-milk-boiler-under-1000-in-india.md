@@ -10,7 +10,7 @@ date: 2026-12-07
 
 Every Indian kitchen has lost milk to the stove at least once. You turn away for twenty seconds, the cream layer puffs up, and half a litre is all over the burner. A whistling milk boiler fixes that problem by heating the milk with a jacket of boiling water, and under ₹1,000 you can buy a good one from Pigeon, Premier or Next Future.
 
-This guide compares three double wall milk boilers and one open triply milk pan on Amazon.in. Every price, rating, rank and spec below was copied from the Amazon.in product page on 7 December 2026. We explain how the whistle cooker actually works, when an open pan is the better buy, the listing details that do not add up, and the Quality Control Order that has made the ISI mark compulsory on stainless steel utensils.
+This guide compares three double wall milk boilers and one open triply milk pan, with every number copied from Amazon.in on 7 December 2026. We also explain how the whistle cooker works, when an open pan is better, and the ISI rule for steel utensils.
 
 ## Quick answer
 
@@ -40,7 +40,7 @@ MRPs on the listings were ₹1,140 (Pigeon), ₹1,070 (Premier), ₹849 (Next Fu
 
 The Pigeon Elegant (model PGN_1040) costs about ₹825 against an MRP of ₹1,140 ([Amazon listing](https://www.amazon.in/dp/B00NL198K8?tag=rupeesmart01-21){:rel="sponsored nofollow noopener"}). It has 3,354 ratings, by far the most of any milk boiler we checked, with an average of 3.7. It ranks 122 in Pots and Pans and 3,931 in Home and Kitchen, and 400+ were bought last month.
 
-The listing title only says "Elegant", but the brand field and the manufacturer section both say Pigeon. Pigeon describes it as heavy gauge, food grade stainless steel with cool touch Bakelite handles and knobs, a whistle for releasing steam, and a base that works on gas, induction and hot plates. It is listed as dishwasher safe. The body is 15.9 x 15.9 x 16.5 cm and weighs 0.55 kg. The page gives a 6 month warranty and India as the country of origin, with Sree Mukesh Marketing in Chennai as the manufacturer.
+The listing title only says "Elegant", but the brand field and the manufacturer section both say Pigeon. Pigeon describes it as heavy gauge, food grade stainless steel with cool touch Bakelite handles and knobs, a whistle for releasing steam, and a base that works on gas, induction and hot plates. It is listed as dishwasher safe. It weighs 0.55 kg, carries a 6 month warranty and is made in India.
 
 **Why it wins:** 2 litres is the right size for a family that buys two half litre packets a day plus extra for curd or tea, and no other boiler here has this many ratings.
 
@@ -50,7 +50,7 @@ The listing title only says "Elegant", but the brand field and the manufacturer 
 
 The Premier milk boiler costs about ₹802 against an MRP of ₹1,070 ([Amazon listing](https://www.amazon.in/dp/B00JM90HPS?tag=rupeesmart01-21){:rel="sponsored nofollow noopener"}). It is rated 4.0 from 1,210 ratings, the best score among the three whistle cookers, ranks 217 in Pots and Pans, and 200+ were bought last month.
 
-The listing explains the method well: water goes in the outer container, milk in the inner one, and the whistle blows on its own when the milk is hot. Premier mentions rust proof screws and nuts, cool touch Bakelite handles, a single piece pressed body with a mirror finish, and dishwasher safe cleaning. It weighs 0.8 kg, the heaviest here, and is also sold in 1 and 2 litre sizes.
+The listing explains the method well: water goes in the outer container, milk in the inner one, and the whistle blows on its own when the milk is hot. It has rust proof screws, cool touch Bakelite handles and a single piece pressed body, and is dishwasher safe. At 0.8 kg it is the heaviest here, and it also comes in 1 and 2 litre sizes.
 
 **Watch out for:** the title says "Induction Base", but one bullet says it is "built for gas stovetop use". If you cook only on induction, test it with a magnet or confirm with the seller before you rely on it.
 
@@ -60,7 +60,7 @@ The listing explains the method well: water goes in the outer container, milk in
 
 The Next Future milk cooker (model NEXT_MB) costs about ₹449 against an MRP of ₹849 ([Amazon listing](https://www.amazon.in/dp/B0DY19WW52?tag=rupeesmart01-21){:rel="sponsored nofollow noopener"}). It is rated 3.8 from 177 ratings, ranks 571 in Pots and Pans, and 50+ were bought last month. A 500 ml version sells for about ₹399.
 
-It comes with a handle, lid, knob and whistle, and says it works on gas and induction. Next Future claims a thicker gauge, rust proof food grade steel. It measures 15 x 19 x 16 cm and weighs 0.5 kg.
+It comes with a handle, lid, knob and whistle, and says it works on gas and induction. Next Future claims a thicker gauge, rust proof food grade steel.
 
 **Watch out for:** the product description calls it the "Next Future 5-Star Stainless Steel Milk Boiler", and 5-Star is a separate brand on Amazon, so some of the copy looks borrowed. Judge it on the photos, the reviews and the price, not the marketing text. One litre is enough for one or two people, not a family.
 
@@ -73,10 +73,6 @@ It has a 3 layer triply base with an aluminium core, a pour spout and a riveted 
 **Why include it:** if you boil milk and immediately make tea in the same pot, or you want to reduce milk for kheer, an open pan with a thick base is faster and lets you stir. You still have to watch it near the boil.
 
 <p class="cta"><a href="https://www.amazon.in/dp/B0BWRGKDKF?tag=rupeesmart01-21" rel="sponsored nofollow noopener" target="_blank"><strong>Check Milton Pro Cook tea pan price on Amazon &rarr;</strong></a></p>
-
-### Also checked
-
-The Prabha 1.1 litre milk pot (about ₹863, 4.1 from 165 ratings) has a glass lid with a steam vent but is an open pot, not a double wall cooker, and costs more than the Milton with fewer ratings. Borosil's new 1.5 litre milk boiler was ₹999 with only 19 ratings, too few to judge.
 
 ## Whistle milk cooker or open pan: which should you buy?
 
@@ -158,11 +154,11 @@ Yes. Under S.O. 1661(E) of 30 March 2026, stainless steel utensils must meet IS 
 
 ## Our pick
 
-For most homes, the [Pigeon Elegant 2 litre milk boiler](https://www.amazon.in/dp/B00NL198K8?tag=rupeesmart01-21){:rel="sponsored nofollow noopener"} is the safest buy at about ₹825. If you mostly make chai and like to stir, get the Milton Pro Cook triply pan instead, and pair it with a [stainless steel kadai]({{ "/best-stainless-steel-kadai-under-1500-in-india/" | relative_url }}) if you are moving your kitchen off non stick.
+For most homes, the [Pigeon Elegant 2 litre milk boiler](https://www.amazon.in/dp/B00NL198K8?tag=rupeesmart01-21){:rel="sponsored nofollow noopener"} is the safest buy at about ₹825. If you mostly make chai and like to stir, get the Milton Pro Cook triply pan instead,.
 
 ## Sources
 
-- Amazon.in product pages for Pigeon Elegant PGN_1040 (B00NL198K8), Premier 1.5 L (B00JM90HPS), Next Future NEXT_MB (B0DY19WW52), Milton Pro Cook tea pan (B0BWRGKDKF) and Prabha 1.1 L milk pot (B0C2VFX8ST), all checked 7 December 2026
+- Amazon.in product pages for Pigeon Elegant PGN_1040 (B00NL198K8), Premier 1.5 L (B00JM90HPS), Next Future NEXT_MB (B0DY19WW52), Milton Pro Cook tea pan (B0BWRGKDKF) all checked 7 December 2026
 - Dr K. Anbarasu, Quality Control Wing, Tamil Nadu Milk Producers Federation, "Milk cooker", Question corner: [The Hindu](https://www.thehindu.com/sci-tech/question-corner/article7177416.ece)
 - S.O. 1661(E), 30 March 2026, Cookware, Utensils and Cans for Foods and Beverages (Quality Control) Order, 2026: [BIS](https://www.bis.gov.in/wp-content/uploads/2026/04/Cookware-Utensils-and-Cans-for-Foods-and-Beverages-Quality-Control-Order-2026.pdf)
 
@@ -171,6 +167,7 @@ For most homes, the [Pigeon Elegant 2 litre milk boiler](https://www.amazon.in/d
 - [Best Multipurpose Electric Kettle Under Rs 2,000 in India]({{ "/best-multipurpose-electric-kettle-under-2000-in-india/" | relative_url }})
 - [Best Idli Maker Under Rs 1,000 in India]({{ "/best-idli-maker-under-1000-in-india/" | relative_url }})
 - [Best Stainless Steel Pressure Cooker Under Rs 2,000 in India]({{ "/best-stainless-steel-pressure-cooker-under-2000-in-india/" | relative_url }})
+- [Best Stainless Steel Kadai Under Rs 1,500 in India]({{ "/best-stainless-steel-kadai-under-1500-in-india/" | relative_url }})
 - [Best Vacuum Flask Under Rs 1,000 in India]({{ "/best-vacuum-flask-under-1000-in-india/" | relative_url }})
 - [Best Induction Cooktop Under Rs 3,000 in India]({{ "/best-induction-cooktop-under-3000-in-india/" | relative_url }})
 - [Best Electric Kettle Under Rs 1,000 (Rupee Smart Guides)](https://avijitgoel-gif.github.io/best-electric-kettle-under-1000-in-india/)
